@@ -3,3 +3,4 @@ fehér
 fekete
 tarka
 foltos
+barna
