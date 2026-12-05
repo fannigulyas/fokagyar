@@ -1,6 +1,5 @@
 szürke
 fehér
-fekete
 tarka
 foltos
 barna
