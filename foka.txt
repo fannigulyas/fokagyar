@@ -1,5 +1,3 @@
-szürke
-fehér
-tarka
-foltos
-barna
+egy ketto harom
+
+{P}
